@@ -10,6 +10,6 @@
 | key expression | Translation | Example |
 | ---- | ----- | ---- |
 | That’s it from my end | 私からは以上です | |
-| have a second thought | 考え直したんですが | I am now having a second thought about this and maybe A is overill for this use-case. |
+
 
 

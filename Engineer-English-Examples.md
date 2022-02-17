@@ -1,15 +1,16 @@
 ## General
 
-| key expression | Translation | Example |
-| ---- | ----- | ---- |
-| have a second thought | 考え直したんですが | I am now having a second thought about this and maybe A is overill for this use-case. |
-| when it comes to | に関していえば | ’DoorDash right now is on the lean side when it comes to TPMs. |
+| key expression | Example | Translation |
+| ---- |-----|----|
+| have a second thought | I am now having a second thought about this and maybe A is overill for this use-case. | これちょっと考え直したんだけど、このユースケースに対してAはやりすぎかも |
+| when it comes to | ’DoorDash right now is on the lean side when it comes to TPMs. |TPMに関していえば、今のDoorDashはlean寄りです。|
+| In a nutshell | The ABC function, in a nutshell, |ABC機能についてざっくり言うと、|
 
 ## Meetings
 
-| key expression | Translation | Example |
+| key expression | Example | Translation |
 | ---- | ----- | ---- |
-| That’s it from my end | 私からは以上です | |
+| That’s it from my end | | 私からは以上です |
 
 
 

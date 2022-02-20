@@ -7,6 +7,7 @@
 | In a nutshell | The ABC function, in a nutshell, |ABC機能についてざっくり言うと、|
 |Up to this point| Up to this point, we've seen how components can manage their own state.|ここまで、componentがどうやって自分の状態を管理するかを見てきました。|
 |streamline|We need to consider ways of steamlining our code.|コードももっと効率よくする方法を考えないといけない|
+|be as follows|The query string is as follows|クエリは以下になります|
 
 ## Meetings
 

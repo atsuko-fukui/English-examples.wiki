@@ -8,6 +8,7 @@
 |Up to this point| Up to this point, we've seen how components can manage their own state.|ここまで、componentがどうやって自分の状態を管理するかを見てきました。|
 |streamline|We need to consider ways of steamlining our code.|コードももっと効率よくする方法を考えないといけない|
 |be as follows|The query string is as follows|クエリは以下になります|
+|incorporate into|I think it might be preferable to incorporate this into funA.|これはfunAに組み込んだほうがいいかも|
 
 ## Meetings
 

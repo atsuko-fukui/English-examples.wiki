@@ -9,6 +9,7 @@
 |streamline|We need to consider ways of steamlining our code.|コードももっと効率よくする方法を考えないといけない|
 |be as follows|The query string is as follows|クエリは以下になります|
 |incorporate into|I think it might be preferable to incorporate this into funA.|これはfunAに組み込んだほうがいいかも|
+|come to mind|Does anything come to mind?|何か心当たりはありますか？|
 
 ## Meetings
 

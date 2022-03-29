@@ -16,6 +16,8 @@
 | key expression | Example | Translation |
 | ---- | ----- | ---- |
 | That’s it from my end | | 私からは以上です |
+| elaborate | Will you elaborate on that?| それについて詳しく教えてください。 |
+
 
 
 

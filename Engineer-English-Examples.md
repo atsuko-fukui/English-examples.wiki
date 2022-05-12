@@ -10,6 +10,7 @@
 |be as follows|The query string is as follows|クエリは以下になります|
 |incorporate into|I think it might be preferable to incorporate this into funA.|これはfunAに組み込んだほうがいいかも|
 |come to mind|Does anything come to mind?|何か心当たりはありますか？|
+|overarching|Our overarching goal across all of these initiatives is to help bring the metaverse to life.|これら全ての取り組みに共通する目標は、メタバースを実現するための支援をすることです。|
 
 ## Meetings
 

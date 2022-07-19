@@ -12,6 +12,7 @@
 |come to mind|Does anything come to mind?|何か心当たりはありますか？|
 |overarching|Our overarching goal across all of these initiatives is to help bring the metaverse to life.|これら全ての取り組みに共通する目標は、メタバースを実現するための支援をすることです。|
 |for the sake of|Don't code for the sake of coding.|コーディングが目的でコードを書いてはいけない|
+|direct|Please direct me to the right person.|適切な人へ回してもらえますか？|
 
 ## Meetings
 

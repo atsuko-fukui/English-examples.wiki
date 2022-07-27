@@ -13,6 +13,7 @@
 |overarching|Our overarching goal across all of these initiatives is to help bring the metaverse to life.|これら全ての取り組みに共通する目標は、メタバースを実現するための支援をすることです。|
 |for the sake of|Don't code for the sake of coding.|コーディングが目的でコードを書いてはいけない|
 |direct|Please direct me to the right person.|適切な人へ回してもらえますか？|
+|-|Do you have a rough ETA for Task A?|Task Aはいつ頃終わりそうですか？|
 
 ## Meetings
 
@@ -20,6 +21,7 @@
 | ---- | ----- | ---- |
 | That’s it from my end | | 私からは以上です |
 | elaborate | Will you elaborate on that?| それについて詳しく教えてください。 |
+| hop off | I need to hop off for another meeting,| 次のミーティング行かなきゃ |
 
 
 
